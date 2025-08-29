@@ -1,0 +1,55 @@
+// src/icons/index.js
+import {
+  FiGrid,
+  FiUsers,
+  FiCalendar,
+  FiBell,
+  FiSettings,
+  FiCreditCard,
+  FiRepeat,
+  FiFileText,
+  FiLogOut,
+  FiSearch,
+  FiChevronDown,
+  FiClock,
+  FiCheck,
+  FiInfo,
+  FiPieChart,
+  FiBarChart2,
+  FiDollarSign,
+  FiHash,
+  FiChevronRight,
+  FiSliders,
+  FiUser,
+  FiTruck,
+} from "react-icons/fi";
+
+import { FaCar } from "react-icons/fa";
+
+const Icons = {
+  Dashboard: FiGrid,
+  Drivers: FiUsers,
+  Bookings: FiCalendar,
+  Notifications: FiBell,
+  Filter: FiSliders,
+  Settings: FiSettings,
+  PaymentDetails: FiCreditCard,
+  Transactions: FiRepeat,
+  CarReport: FiFileText,
+  Logout: FiLogOut,
+  Search: FiSearch,
+  Dropdown: FiChevronDown,
+  Time: FiClock,
+  Check: FiCheck,
+  Info: FiInfo,
+  PieChart: FiPieChart,
+  LineChart: FiBarChart2,
+  Dollar: FiDollarSign,
+  Hash: FiHash,
+  ChevronRight: FiChevronRight,
+  User: FiUser,
+  Truck: FiTruck,
+  Car: FaCar,
+};
+
+export default Icons;
